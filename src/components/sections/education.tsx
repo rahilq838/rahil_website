@@ -13,17 +13,17 @@ export function Education() {
         { type: "String", name: "city", value: "'Pune'" },
       ]}
     >
-      <ol className="space-y-7">
+      <ol className="space-y-8">
         {profile.education.map((e) => (
-          <li key={`${e.school}-${e.start}`} className="grid gap-2 sm:grid-cols-[140px_1fr]">
-            <div className="text-xs font-medium uppercase tracking-wider text-muted-foreground tabular-nums">
+          <li key={`${e.school}-${e.start}`} className="grid gap-3 sm:grid-cols-[140px_1fr]">
+            <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-muted-foreground tabular-nums">
               {e.start} — {e.end}
             </div>
             <div>
-              <h3 className="text-base font-medium">{e.school}</h3>
-              <p className="mt-0.5 text-sm text-foreground/75">{e.degree}</p>
+              <h3 className="text-[17px] font-semibold leading-snug text-accent-brand">{e.school}</h3>
+              <p className="mt-1 text-[15px] text-foreground/90">{e.degree}</p>
               {e.notes && (
-                <p className="mt-2 text-sm text-muted-foreground">{e.notes}</p>
+                <p className="mt-2 text-[14px] leading-relaxed text-muted-foreground">{e.notes}</p>
               )}
             </div>
           </li>

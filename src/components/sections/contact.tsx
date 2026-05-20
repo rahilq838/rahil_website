@@ -16,7 +16,7 @@ export function Contact() {
         { type: "bool", name: "openToWork", value: "true" },
       ]}
     >
-      <p className="text-base leading-relaxed text-foreground/85">
+      <p className="prose-body text-foreground/95">
         The fastest way to reach me is by email. I&apos;m also active on the
         platforms below.
       </p>

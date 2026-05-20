@@ -14,7 +14,7 @@ export function About() {
         { type: "int", name: "yearsOfExperience", value: "4" },
       ]}
     >
-      <p className="text-base leading-relaxed text-foreground/85">
+      <p className="prose-body text-foreground/95">
         {profile.about}
       </p>
     </SectionShell>

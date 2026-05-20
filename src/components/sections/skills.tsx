@@ -18,18 +18,18 @@ export function Skills() {
         { type: "String", name: "primary", value: "'Flutter'" },
       ]}
     >
-      <dl className="space-y-6">
+      <dl className="space-y-7">
         {Object.entries(profile.skills).map(([category, items]) => (
-          <div key={category} className="grid gap-2 sm:grid-cols-[140px_1fr]">
-            <dt className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          <div key={category} className="grid gap-3 sm:grid-cols-[140px_1fr]">
+            <dt className="text-[12px] font-semibold uppercase tracking-[0.12em] text-muted-foreground">
               {category}
             </dt>
-            <dd className="flex flex-wrap gap-1.5">
+            <dd className="flex flex-wrap gap-2">
               {items.map((s) => (
                 <Badge
                   key={s}
                   variant="secondary"
-                  className="font-normal bg-foreground/5 text-foreground/90 border border-foreground/10"
+                  className="text-[13px] font-medium px-2.5 py-0.5 bg-foreground/5 text-foreground/95 border border-foreground/10"
                 >
                   {s}
                 </Badge>

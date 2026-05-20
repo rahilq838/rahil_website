@@ -68,7 +68,7 @@
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.38 0 0);
+  --muted-foreground: oklch(0.32 0 0);
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
@@ -111,11 +111,12 @@
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
+  --muted-foreground: oklch(0.78 0 0);
   --accent: oklch(0.269 0 0);
   --accent-foreground: oklch(0.985 0 0);
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
+  /* Override muted-foreground for dark mode just below */
   --input: oklch(1 0 0 / 15%);
   --ring: oklch(0.556 0 0);
   --chart-1: oklch(0.87 0 0);
@@ -140,12 +141,35 @@
   body {
     @apply text-foreground;
     background: transparent;
+    font-feature-settings: "ss01", "cv11", "kern";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
   html {
     @apply font-sans;
     scroll-behavior: smooth;
     /* Account for the fixed IDE top chrome when jumping to section anchors. */
     scroll-padding-top: 132px;
+  }
+}
+
+@layer utilities {
+  /* Body prose: comfortable reading size + relaxed line-height. */
+  .prose-body {
+    font-size: 1.0625rem; /* 17px */
+    line-height: 1.7;
+    letter-spacing: -0.005em;
+  }
+  .prose-body-sm {
+    font-size: 0.9375rem; /* 15px */
+    line-height: 1.65;
+  }
+  /* Accent the inline brand color used on company / school names. */
+  .text-accent-brand {
+    color: #2a4ea8;
+  }
+  .dark .text-accent-brand {
+    color: #9ab9ff;
   }
 }
 
